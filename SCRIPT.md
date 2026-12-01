@@ -6,7 +6,7 @@
 
 ## Characters
 - **Ella:** about 9, with fair skin and long golden-blonde curls. Wears a black helmet, a navy puffy jacket at the barn, and a navy show jacket with white breeches on show day. Brave, but nervous inside.
-- **Streep:** a boy: a small, chunky pinto pony with a chocolate-and-white coat, a white blaze, and a shaggy dark mane. Calm, wise and a little sassy. _Secretly talks, but only to Ella, in a warm, dry man's voice._
+- **Streep:** a boy: a small, chunky pinto pony with a chocolate-and-white coat, a white blaze, and a shaggy dark mane. Calm, wise and a little sassy. _Secretly talks, but only to Ella, in a young, playful, cheeky boy's voice._
 - **Barn cat:** a tabby. A sneaky treat thief, with one "Mrrp."
 
 ---
@@ -69,6 +69,6 @@
 - **Budget check:** 60 seconds uses about all of ArtCraft Basic's ~63 seconds a month. Any retakes will need a credit pack.
 
 ## Your choices
-1. ✅ **Streep's voice:** a warm, dry man's voice. Streep is a boy (changed by the owner 2026-12-01).
+1. ✅ **Streep's voice:** a young, playful, cheeky boy's voice. Streep is a boy (changed by the owner 2026-12-01).
 2. ✅ **Ribbon color:** blue, to match the navy jacket and riding colors in her real photos.
 3. ✅ No line changes.
