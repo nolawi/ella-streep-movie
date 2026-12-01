@@ -44,7 +44,7 @@ Ella is a child, so:
 | 6 ✅ Done 2026-12-01 (all 6 on Seedance 2.0 Fast, 118 ArtCraft credits left) | **Make the shots** | Write each video prompt, one shot at a time, with the exact settings to pick | Paste it into ArtCraft, press Generate, and send me the clip | About $10–20 total |
 | 7 ✅ Done 2026-12-01 (production/music/make_music.py) | **Music and sound** | Make a soft music track | Nothing | Free (or Suno, about $10) |
 | 8 ✅ v1 cut made 2026-12-01: /mnt/project-files/ella-streep/movie/ella-streep-movie-v1.mp4 (waiting for owner's review) | **Put it together** | Cut the shots, voices and music into one 60-second movie | Watch it | Free |
-| 9 | **Share** | Upload to Google Drive and send you a link to text | Text it to the family | Free |
+| 9 ✅ Done 2026-12-01: Google Drive, anyone with the link can view | **Share** | Upload to Google Drive and send you a link to text | Text it to the family | Free |
 
 **Total expected cost: about $12–30**, mostly for the video step.
 
