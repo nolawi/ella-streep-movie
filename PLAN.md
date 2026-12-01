@@ -69,23 +69,38 @@ From the guide's lessons (its example project wasted about half its credits):
 6. I keep chat short. Decisions go in this file, so we don't re-explain anything.
 7. I read only the guide sections each step needs, not the whole guide, which is very long.
 
-## 7. What's still needed before step 1
+## 7. Setup checklist
 
-- [ ] Your answers to the 4 questions in section 1
-- [ ] Your OK on this plan
+**Ready (checked 2026-12-01):**
+- ✅ Private repo with this plan, linked to the AI Film Pipeline (`pipeline/`)
+- ✅ The pipeline's 4 skills installed for Claude (`.claude/skills/`: director, image prompts, video prompts, QC)
+- ✅ Ella's reference photos (7) and videos (2) saved privately in project files (`ella-streep/reference/`), plus a words-only look sheet in `design/looks.md`
+- ✅ Editing tools: ffmpeg and iPhone photo (HEIC) support
+- ✅ Character pictures: Figma AI image tool works (and ArtCraft has its own)
+- ✅ Sharing: Google Drive upload and link sharing work (files up to about 7 MB)
+- ✅ Your Mac's Downloads folder is connected, so I can pick up clips you download from ArtCraft
+- ✅ Claude's built-in browser on your Mac is available, so I can help click through ArtCraft with you watching
 
-Before step 6 (making the shots):
-- [ ] An **ArtCraft** account (getartcraft.com, Basic $10/month). I'll walk you through it, and it takes about 5 minutes. **Don't buy it until the script is approved.**
-- [ ] A choice of voice option (A, B or C)
-- [ ] _Optional:_ a Suno account, only if you want a fancier song
+**Needs you (before step 6):**
+- [ ] Your answers to the 4 questions in section 1, then your OK on the script
+- [ ] An **ArtCraft** account (see the steps below). **Don't buy it until the script is approved.**
+- [ ] A choice of voice option (A, B or C in section 5)
 
-No API keys are needed. You sign in to ArtCraft yourself, and passwords are never stored in this repo.
+**Not reachable from Claude's cloud workspace** (this doesn't block us, because these run on your Mac or in your browser): getartcraft.com, elevenlabs.io, suno.com, fal.ai.
+
+### ArtCraft sign-up (about 5 minutes, when we're ready)
+1. On your Mac, go to **getartcraft.com** and sign up with your email or Google.
+2. Choose the **Basic plan ($10/month)**.
+3. Open the **Generate** page and check that the model shows **Seedance 2.0**.
+4. That's it. For each shot, I'll give you the prompt and settings (9:16 Tall, 720p, length, 1 copy), or I can click through it with you in the built-in browser.
+5. Cancel the plan when the movie is done.
 
 ## 8. What's in this repo
 
 ```
 PLAN.md              ← this file: decisions and steps
 CLAUDE.md            ← working rules for Claude (short)
+.claude/skills/      ← the pipeline's 4 skills, linked for Claude
 script/              ← step 1: the script with dialogue
 design/              ← steps 2–3: character and place prompts, plus chosen images
 production/          ← steps 4–6: shot list, prompts, generation log
