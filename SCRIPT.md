@@ -5,7 +5,7 @@
 > **Look:** a warm 3D family-movie cartoon in tall 9:16. Ella is a cartoon inspired by her look and is never photoreal.
 
 ## Characters
-- **Ella:** about 9, with long curly light-brown hair. Wears a black helmet, a navy puffy jacket at the barn, and a navy show jacket with white breeches on show day. Brave, but nervous inside.
+- **Ella:** about 9, with fair skin and long golden-blonde curls. Wears a black helmet, a navy puffy jacket at the barn, and a navy show jacket with white breeches on show day. Brave, but nervous inside.
 - **Streep:** a boy: a small, chunky pinto pony with a chocolate-and-white coat, a white blaze, and a shaggy dark mane. Calm, wise and a little sassy. _Secretly talks, but only to Ella, in a warm, dry man's voice._
 - **Barn cat:** a tabby. A sneaky treat thief, with one "Mrrp."
 

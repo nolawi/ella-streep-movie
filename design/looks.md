@@ -3,8 +3,9 @@
 The real photos and videos stay in the project's files under `ella-streep/reference/`. They are never uploaded to AI tools and never stored in this repo. Prompts use these word descriptions instead, without names.
 
 ## Ella (stylized cartoon, never photoreal)
-- Girl of about 9 with light-brown skin and freckle-free warm cheeks
-- Long, very curly light-brown hair, often in a low ponytail
+- Girl of about 9 with fair, lightly warm peachy skin and rosy cheeks, hazel-brown eyes, natural (not exaggerated) face
+- Long, tightly curly golden-blonde hair with honey highlights, in a low ponytail
+- Updated by the owner 2026-12-01 (v2). Locked sheet: design/chosen/ella-sheet.png
 - Riding: black riding helmet, black puffy jacket or navy show jacket with a white shirt, white or navy breeches, tall black boots
 - Show day: round white number tag "49" on the pony's bridle
 - Off the horse: red top with little strawberries and a white eyelet skirt (summer)
