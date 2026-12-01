@@ -112,3 +112,8 @@ design/              ← steps 2–3: character and place prompts, plus chosen i
 production/          ← steps 4–6: shot list, prompts, generation log
 pipeline/            ← the AI Film Pipeline guide (reference copy, linked)
 ```
+
+### Voices picked (2026-12-01, ElevenLabs, the owner's own subscription)
+- **Ella:** "Jasmine - Natural Young American Voice" (ElevenLabs voice library), model Eleven v4.
+- **Streep:** "Nubee – Sarcastic Podcast Host" (calm, dry humor, American man), model Eleven v4.
+- Samples: `/mnt/project-files/ella-streep/voices/`. Used through Voice Changer on each shot's dialogue so the voices stay the same in every scene.
