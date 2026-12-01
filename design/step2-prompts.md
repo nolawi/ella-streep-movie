@@ -25,7 +25,7 @@ Mid-gray seamless studio backdrop applied uniformly across all six panels, even 
 
 ## 2. Streep — character sheet (16:9)
 ```
-A 6-panel character reference sheet arranged as a 3-column by 2-row grid in a single horizontal frame, separated by thin clean white gutters. Each panel shows the same single stylized 3D animated-feature-film character: a small, chunky, short-legged pinto pony mare with a soft rounded body, a coat of large chocolate-brown and creamy-white patches, a wide white blaze running down her face to a pink-and-grey muzzle, big gentle dark-brown eyes with long lashes and an expressive, slightly sassy brow, and a thick shaggy dark-brown mane, forelock and long tail. She wears a simple brown leather bridle.
+A 6-panel character reference sheet arranged as a 3-column by 2-row grid in a single horizontal frame, separated by thin clean white gutters. Each panel shows the same single stylized 3D animated-feature-film character: a small, chunky, short-legged pinto pony gelding with a soft rounded body, a coat of large chocolate-brown and creamy-white patches, a wide white blaze running down his face to a pink-and-grey muzzle, big gentle dark-brown eyes and an expressive, slightly sassy brow, and a thick shaggy dark-brown mane, forelock and long tail. He wears a simple brown leather bridle.
 Panel 1 (top-left): full body side view facing screen-right, standing square.
 Panel 2 (top-center): head close-up, three-quarter view, one brow raised with a knowing look.
 Panel 3 (top-right): full body back three-quarter view, tail and patch pattern visible.

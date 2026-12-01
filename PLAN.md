@@ -14,7 +14,7 @@ A **1-minute talking cartoon** about Ella and her pony **Streep**. It's a real a
 | Who it's for | A gift for Ella that the family watches together | _waiting_ |
 | Look | **3D family-movie cartoon**, the best look for talking faces and funny expressions | _waiting_ |
 | Story | **Streep can secretly talk** and gets Ella ready for the big show (#49) | _waiting_ |
-| Who talks | Ella and Streep (plus the barn cat for one joke) | ✅ Streep is a girl (mare), with a warm woman's voice |
+| Who talks | Ella and Streep (plus the barn cat for one joke) | ✅ Streep is a boy, with a warm, dry man's voice (changed 2026-12-01) |
 | Length | 60 seconds, made from about 6 shots of 8 to 12 seconds each | ✅ |
 | Shape | Tall phone video (9:16) for texting | _confirm_ |
 
