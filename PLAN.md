@@ -35,7 +35,7 @@ Ella is a child, so:
 | 3 | **Places** | Write prompts for 2–3 backgrounds: the stall, the arena at dusk, and the show ring | Pick the ones you like | About $1–2 |
 | 4 | **Shot list** | Map all 6 shots: what we see, who talks, and how long each runs | Say OK | Free |
 | 5 | **Voices** | Set up the two voices (see section 5) | Choose the voices | $0–5 |
-| 6 | **Make the shots** | Write each video prompt, one shot at a time | Paste each into ArtCraft and press Generate (or let me drive your browser) | About $10–30 total |
+| 6 | **Make the shots** | Write each video prompt and run it on fal.ai, one shot at a time | Watch each shot and say keep or redo | About $20–35 total |
 | 7 | **Music and sound** | Make a soft music track | Nothing | Free (or Suno, about $10) |
 | 8 | **Put it together** | Cut the shots, voices and music into one 60-second movie | Watch it | Free |
 | 9 | **Share** | Upload to Google Drive and send you a link to text | Text it to the family | Free |
@@ -46,7 +46,10 @@ Ella is a child, so:
 
 Based on the **AI Film Pipeline** guide (https://github.com/Gregory-Esman/ai-film-pipeline), changed to suit a cartoon:
 
-- **Video: ArtCraft Basic ($10/month).** It runs Seedance 2.0, the model the guide recommends, and covers about 63 seconds of video a month. Retakes may need a second month or a top-up. Higgsfield ($34–49/month) is the pricier pro version, and we don't need it.
+- **Video: Seedance 2.0**, the model the guide recommends. It's the only step that needs a paid tool. There are two ways to pay for it:
+  - **Recommended: fal.ai pay-as-you-go.** There's no subscription. It costs about $0.25–0.30 per second at 720p, so roughly $20–35 for 60 seconds plus retakes. You add credit once, and Claude can run the generations, so you don't have to click. _Needs: fal.ai added to this project's allowed network sites (currently blocked)._
+  - **Alternative: ArtCraft Basic ($10/month)**, which covers about 63 seconds a month. You paste the prompts into it yourself. You can cancel after the project.
+  - Higgsfield ($34–49/month) is the pricier pro version, and we don't need it.
 - **Character pictures:** GPT Image or Nano Banana Pro, through ArtCraft or Figma AI credits (Figma already worked for us).
 - **Music:** I can write it from scratch for free, or we use Suno if you'd like a fancier song.
 - **Editing:** I do it here with ffmpeg, so you won't need an editing app. The guide's extra paid steps (Topaz upscaling and a pro editing app) are skipped.
@@ -74,11 +77,11 @@ From the guide's lessons (its example project wasted about half its credits):
 - [ ] Your OK on this plan
 
 Before step 6 (making the shots):
-- [ ] An **ArtCraft** account (getartcraft.com, Basic $10/month). I'll walk you through it, and it takes about 5 minutes.
+- [ ] Video tool: either **fal.ai** (pay-as-you-go: add credit, make an API key, and allow `fal.ai` and `queue.fal.run` in Project settings → Cloud environment → Network access) **or** an **ArtCraft** account ($10/month)
 - [ ] A choice of voice option (A, B or C)
 - [ ] _Optional:_ a Suno account, only if you want a fancier song
 
-No API keys are needed. You'll sign in to ArtCraft yourself, and nothing is stored in this repo.
+Keys and passwords are **never** stored in this repo. A fal.ai key goes in the project's cloud environment as a secret.
 
 ## 8. What's in this repo
 
