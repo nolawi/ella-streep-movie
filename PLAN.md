@@ -115,5 +115,5 @@ pipeline/            ← the AI Film Pipeline guide (reference copy, linked)
 
 ### Voices picked (2026-12-01, ElevenLabs, the owner's own subscription)
 - **Ella:** "Jasmine - Natural Young American Voice" (ElevenLabs voice library), model Eleven v4. ✅ owner OK 2026-12-01
-- **Streep:** "Valf - Young, Playful & Sarcastic" (young American boy), model Eleven v4. The owner wanted him younger, so this replaced "Nubee" (too grown-up). Waiting for the owner's OK.
+- **Streep:** "Valf - Young, Playful & Sarcastic" (young American boy), model Eleven v4. The owner wanted him younger, so this replaced "Nubee" (too grown-up). ✅ owner OK 2026-12-01
 - Samples: `/mnt/project-files/ella-streep/voices/`. Used through Voice Changer on each shot's dialogue so the voices stay the same in every scene.
