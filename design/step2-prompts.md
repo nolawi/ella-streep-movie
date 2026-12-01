@@ -55,5 +55,7 @@ A stylized 3D animated-feature-film environment, no characters: a sunny horse-sh
 
 ## 6. Place — the show ring (9:16)
 ```
-A stylized 3D animated-feature-film environment, no characters: a large sandy show-jumping ring on a sunny day, raked tan sand, a white rail fence around it, and several colorful jumps with striped poles in blue, white and red. In the center foreground, the biggest jump: a tall blue-and-white striped oxer with flower boxes at its base. A grandstand with a soft blurred crowd in the background, white barns and green trees beyond. Low angle from the approach so the big jump feels tall and exciting. Soft sunlit haze for depth. Polished family animated-feature render, no photorealism, no readable text or logos.
+A tall vertical full-bleed 9:16 image that fills the entire frame edge to edge, no black bars, no letterboxing, no borders. A stylized 3D animated-feature-film environment, no characters: a large sandy show-jumping ring on a sunny day, raked tan sand, a white rail fence around it, and several colorful jumps with striped poles in blue, white and red. In the center foreground, the biggest jump: a tall blue-and-white striped oxer with flower boxes at its base. A grandstand with a soft blurred crowd in the background, white barns and green trees beyond. Low angle from the approach so the big jump feels tall and exciting. Soft sunlit haze for depth. Polished family animated-feature render, no photorealism, no readable text or logos.
 ```
+
+> Note: prompt #6 needed the "full-bleed, no black bars" opening (take 1 came back letterboxed). Add it to any 9:16 still that comes back with bars.
