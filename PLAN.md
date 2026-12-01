@@ -40,7 +40,7 @@ Ella is a child, so:
 | 2 ✅ Done 2026-12-01: Ella (v2), Streep (a boy), cat locked | **Character designs** | Write the prompts for the Ella cartoon, Streep, and the cat. One "character sheet" each, showing every angle | Pick the version you like | About $1–3 in image credits |
 | 3 ✅ Done 2026-12-01 | **Places** | Stall at night, show ground, show ring (design/chosen/) | Pick the ones you like | About $1–2 |
 | 4 📝 Draft 2026-12-01: production/shot-list.md | **Shot list** | Map all 6 shots: what we see, who talks, and how long each runs | Say OK | Free |
-| 5 | **Voices** | Set up the two voices (see section 5) | Choose the voices | $0–5 |
+| 5 ✅ Option A chosen 2026-12-01 (Seedance speaks the lines; test on shot 2) | **Voices** | Set up the two voices (see section 5) | Choose the voices | $0–5 |
 | 6 | **Make the shots** | Write each video prompt, one shot at a time, with the exact settings to pick | Paste it into ArtCraft, press Generate, and send me the clip | About $10–20 total |
 | 7 | **Music and sound** | Make a soft music track | Nothing | Free (or Suno, about $10) |
 | 8 | **Put it together** | Cut the shots, voices and music into one 60-second movie | Watch it | Free |
@@ -90,7 +90,7 @@ From the guide's lessons (its example project wasted about half its credits):
 **Needs you (before step 6):**
 - [ ] Your answers to the 4 questions in section 1, then your OK on the script
 - [x] **ArtCraft** Basic account: signed up and paid by the owner on 2026-12-01
-- [ ] A choice of voice option (A, B or C in section 5)
+- [x] Voice option: A, Seedance makes the voices (chosen 2026-12-01)
 
 **Not reachable from Claude's cloud workspace** (this doesn't block us, because these run on your Mac or in your browser): getartcraft.com, elevenlabs.io, suno.com, fal.ai.
 
