@@ -37,7 +37,7 @@ Ella is a child, so:
 |---|---|---|---|---|
 | 0 | **Plan** (this file) | Write it | Answer the 4 questions above, then say OK | Free |
 | 1 | **Story and script** | Write a 60-second script with dialogue (about 120 spoken words max) | Read it and say OK or ask for changes | Free |
-| 2 | **Character designs** | Write the prompts for the Ella cartoon, Streep, and the cat. One "character sheet" each, showing every angle | Pick the version you like | About $1–3 in image credits |
+| 2 ✅ OK'd 2026-12-01 (ArtCraft) | **Character designs** | Write the prompts for the Ella cartoon, Streep, and the cat. One "character sheet" each, showing every angle | Pick the version you like | About $1–3 in image credits |
 | 3 | **Places** | Write prompts for 2–3 backgrounds: the stall, the arena at dusk, and the show ring | Pick the ones you like | About $1–2 |
 | 4 | **Shot list** | Map all 6 shots: what we see, who talks, and how long each runs | Say OK | Free |
 | 5 | **Voices** | Set up the two voices (see section 5) | Choose the voices | $0–5 |
