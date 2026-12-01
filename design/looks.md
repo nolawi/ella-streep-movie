@@ -9,7 +9,7 @@ The real photos and videos stay in the project's files under `ella-streep/refere
 - Show day: round white number tag "49" on the pony's bridle
 - Off the horse: red top with little strawberries and a white eyelet skirt (summer)
 
-## Streep (pony)
+## Streep (pony, a girl / mare)
 - Small, chunky pinto pony with a chocolate-brown and white patched coat
 - White blaze down the face and a shaggy dark-brown mane and forelock
 - _Open question:_ the spring photos show a pony with a white body and a blond mane. Is that also Streep?

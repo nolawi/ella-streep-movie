@@ -6,7 +6,7 @@
 
 ## Characters
 - **Ella:** about 9, with long curly light-brown hair. Wears a black helmet, a navy puffy jacket at the barn, and a navy show jacket with white breeches on show day. Brave, but nervous inside.
-- **Streep:** a small, chunky pinto pony with a chocolate-and-white coat, a white blaze, and a shaggy dark mane. Calm, wise and a little sassy. _Secretly talks, but only to Ella._
+- **Streep:** a girl (a mare): a small, chunky pinto pony with a chocolate-and-white coat, a white blaze, and a shaggy dark mane. Calm, wise and a little sassy. _Secretly talks, but only to Ella, in a warm, dry woman's voice._
 - **Barn cat:** a tabby. A sneaky treat thief, with one "Mrrp."
 
 ---
@@ -69,6 +69,6 @@
 - **Budget check:** 60 seconds uses about all of ArtCraft Basic's ~63 seconds a month. Any retakes will need a credit pack.
 
 ## Your choices
-1. **Streep's voice:** a warm, dry woman's voice (my pick, since she's named Streep), or a man's?
+1. ✅ **Streep's voice:** a warm, dry woman's voice (decided 2026-12-01).
 2. **Ribbon color in Shot 6:** blue (1st place), red (2nd), or "any," since the point is that it doesn't matter?
 3. Any line you'd like to change? For example, I could add a line where Ella says your name or a family nickname.
