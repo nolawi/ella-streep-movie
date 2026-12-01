@@ -18,7 +18,7 @@ A **1-minute talking cartoon** about Ella and her pony **Streep**. It's a real a
 | Length | 60 seconds, made from about 6 shots of 8 to 12 seconds each | ✅ |
 | Shape | Tall phone video (9:16) for texting | _confirm_ |
 
-### Story: "Ella & Streep: Show Day" ✅ outline approved 2026-12-01. Full script in [SCRIPT.md](SCRIPT.md), waiting for your OK.
+### Story: "Ella & Streep: Show Day" ✅ outline approved 2026-12-01. Script ✅ approved 2026-12-01: [SCRIPT.md](SCRIPT.md).
 1. **0–15s, the barn the night before:** Ella brushes Streep and admits she's nervous. Streep talks back: "Kid, I've got this."
 2. **15–30s:** Streep coaches her like a funny trainer while the barn cat steals a treat.
 3. **30–50s, show day:** in the navy jacket with #49, they ride the course. At the big jump, Streep whispers "Breathe."

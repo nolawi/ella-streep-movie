@@ -1,6 +1,6 @@
 # Ella & Streep: Show Day — Script
 
-> **Status:** Draft for your OK. Nothing gets generated until you approve it.
+> **Status:** ✅ Approved by the owner on 2026-12-01 (locked).
 > **Length:** 60 seconds = 6 shots × 10 seconds, about 75 spoken words.
 > **Look:** a warm 3D family-movie cartoon in tall 9:16. Ella is a cartoon inspired by her look and is never photoreal.
 
@@ -52,7 +52,7 @@
 
 ## Shot 6 — "Best friends" (0:50–1:00)
 **Where:** beside the ring at golden sunset.
-**We see:** a small ribbon on Streep's bridle. Ella hops down and hugs Streep's face.
+**We see:** a small **blue** ribbon on Streep's bridle, matching Ella's navy show jacket. Ella hops down and hugs Streep's face.
 **Ella:** "I don't even care about the ribbon. I've got you."
 **Streep:** "Best friends... Same time next year?"
 **Ella** _(laughing)_: "Deal."
@@ -70,5 +70,5 @@
 
 ## Your choices
 1. ✅ **Streep's voice:** a warm, dry woman's voice (decided 2026-12-01).
-2. **Ribbon color in Shot 6:** blue (1st place), red (2nd), or "any," since the point is that it doesn't matter?
-3. Any line you'd like to change? For example, I could add a line where Ella says your name or a family nickname.
+2. ✅ **Ribbon color:** blue, to match the navy jacket and riding colors in her real photos.
+3. ✅ No line changes.
