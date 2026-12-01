@@ -41,9 +41,9 @@ Ella is a child, so:
 | 3 ✅ Done 2026-12-01 | **Places** | Stall at night, show ground, show ring (design/chosen/) | Pick the ones you like | About $1–2 |
 | 4 ✅ Approved 2026-12-01: production/shot-list.md | **Shot list** | Map all 6 shots: what we see, who talks, and how long each runs | Say OK | Free |
 | 5 ✅ 2026-12-01: Seedance speaks the lines (lip-sync), then ElevenLabs Voice Changer (owner has a subscription) swaps in two fixed voices so they match across shots. Test on shot 2 | **Voices** | Set up the two voices (see section 5) | Choose the voices | $0–5 |
-| 6 | **Make the shots** | Write each video prompt, one shot at a time, with the exact settings to pick | Paste it into ArtCraft, press Generate, and send me the clip | About $10–20 total |
-| 7 | **Music and sound** | Make a soft music track | Nothing | Free (or Suno, about $10) |
-| 8 | **Put it together** | Cut the shots, voices and music into one 60-second movie | Watch it | Free |
+| 6 ✅ Done 2026-12-01 (all 6 on Seedance 2.0 Fast, 118 ArtCraft credits left) | **Make the shots** | Write each video prompt, one shot at a time, with the exact settings to pick | Paste it into ArtCraft, press Generate, and send me the clip | About $10–20 total |
+| 7 ✅ Done 2026-12-01 (production/music/make_music.py) | **Music and sound** | Make a soft music track | Nothing | Free (or Suno, about $10) |
+| 8 ✅ v1 cut made 2026-12-01: /mnt/project-files/ella-streep/movie/ella-streep-movie-v1.mp4 (waiting for owner's review) | **Put it together** | Cut the shots, voices and music into one 60-second movie | Watch it | Free |
 | 9 | **Share** | Upload to Google Drive and send you a link to text | Text it to the family | Free |
 
 **Total expected cost: about $12–30**, mostly for the video step.
