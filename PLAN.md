@@ -39,7 +39,7 @@ Ella is a child, so:
 | 1 | **Story and script** | Write a 60-second script with dialogue (about 120 spoken words max) | Read it and say OK or ask for changes | Free |
 | 2 ✅ Done 2026-12-01: Ella (v2), Streep (a boy), cat locked | **Character designs** | Write the prompts for the Ella cartoon, Streep, and the cat. One "character sheet" each, showing every angle | Pick the version you like | About $1–3 in image credits |
 | 3 ✅ Done 2026-12-01 | **Places** | Stall at night, show ground, show ring (design/chosen/) | Pick the ones you like | About $1–2 |
-| 4 📝 Draft 2026-12-01: production/shot-list.md | **Shot list** | Map all 6 shots: what we see, who talks, and how long each runs | Say OK | Free |
+| 4 ✅ Approved 2026-12-01: production/shot-list.md | **Shot list** | Map all 6 shots: what we see, who talks, and how long each runs | Say OK | Free |
 | 5 ✅ 2026-12-01: Seedance speaks the lines (lip-sync), then ElevenLabs Voice Changer (owner has a subscription) swaps in two fixed voices so they match across shots. Test on shot 2 | **Voices** | Set up the two voices (see section 5) | Choose the voices | $0–5 |
 | 6 | **Make the shots** | Write each video prompt, one shot at a time, with the exact settings to pick | Paste it into ArtCraft, press Generate, and send me the clip | About $10–20 total |
 | 7 | **Music and sound** | Make a soft music track | Nothing | Free (or Suno, about $10) |

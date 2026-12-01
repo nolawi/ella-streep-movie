@@ -1,6 +1,6 @@
 # Shot List — Ella & Streep: Show Day
 
-> Status: **draft, waiting for the owner's OK** (step 4). Nothing on this list is generated until it is OK'd.
+> Status: ✅ **Approved by the owner 2026-12-01** (step 4).
 > Follows `pipeline/templates/shot-list.md`, trimmed to the core fields. One shot = one ArtCraft (Seedance 2.0) generation.
 
 ## Concept
