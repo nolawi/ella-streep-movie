@@ -83,7 +83,7 @@ From the guide's lessons (its example project wasted about half its credits):
 
 **Needs you (before step 6):**
 - [ ] Your answers to the 4 questions in section 1, then your OK on the script
-- [ ] An **ArtCraft** account (see the steps below). **Don't buy it until the script is approved.**
+- [x] **ArtCraft** Basic account: signed up and paid by the owner on 2026-12-01
 - [ ] A choice of voice option (A, B or C in section 5)
 
 **Not reachable from Claude's cloud workspace** (this doesn't block us, because these run on your Mac or in your browser): getartcraft.com, elevenlabs.io, suno.com, fal.ai.
